@@ -1,0 +1,13 @@
+Assets
+│
+├── Prefabs
+│     └── objectToSpawn.prefab
+│
+├── Scripts
+│     └── TapToPlace.cs
+│
+├── Scenes
+│     └── SampleScene.unity
+│
+├── XR
+│     └── AR Settings
